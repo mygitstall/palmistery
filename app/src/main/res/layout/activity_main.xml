@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/deep_black">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/deep_black"
+        app:title="Рука Судьбы"
+        app:titleTextColor="@color/gold_500"
+        app:subtitle="Хиромантия с ИИ"
+        app:subtitleTextColor="@color/white" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- Иллюстрация руки -->
+        <ImageView
+            android:id="@+id/iv_hand_illustration"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:src="@drawable/ic_hand_palm"
+            android:contentDescription="Иллюстрация ладони"
+            android:alpha="0.85" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Узнай свою судьбу"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/gold_500"
+            android:gravity="center"
+            android:layout_marginTop="32dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Сфотографируй свою ладонь и получи персональный прогноз"
+            android:textSize="16sp"
+            android:textColor="#BBBBBB"
+            android:gravity="center"
+            android:layout_marginTop="12dp"
+            android:maxWidth="280dp" />
+
+        <!-- Большая кнопка -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_take_photo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:text="Сфотографировать ладонь"
+            android:textSize="18sp"
+            android:paddingVertical="16dp"
+            style="@style/Widget.Material3.Button.ElevatedButton"
+            app:icon="@drawable/ic_camera"
+            app:iconGravity="textStart"
+            app:iconPadding="12dp"
+            app:cornerRadius="16dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_choose_gallery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Выбрать из галереи"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            app:strokeColor="@color/gold_500"
+            app:cornerRadius="16dp"
+            android:textColor="@color/gold_500" />
+
+    </LinearLayout>
+
+    <!-- История последних чтений (внизу) -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        app:cardBackgroundColor="@color/surface_dark"
+        app:cardCornerRadius="16dp"
+        android:layout_margin="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Последние прогнозы"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- Здесь позже будет RecyclerView с историей -->
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
